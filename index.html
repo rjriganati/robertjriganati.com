@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Robert J. Riganati — author of The Present: A Backpacking Adventure in Europe and creator of Robert James Art Studio.">
+  <meta name="description" content="Robert J. Riganati — author of The Present: A Backpacking Adventure in Europe, creator of Robert James Art Studio, and the Rigamopolis Media coloring book collection.">
   <title>Robert J. Riganati | Author & Artist</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -296,7 +296,17 @@
         margin-top:26px;
       }
     }
-  </style>
+  
+.collection {margin-top:64px;padding-top:36px;border-top:1px solid var(--line);text-align:center}
+.collection-heading {margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(2.3rem,4vw,3.4rem);font-weight:600;color:var(--navy)}
+.collection-publisher {margin:5px 0 32px;font-family:"Cormorant Garamond",Georgia,serif;font-size:1.3rem;font-style:italic;color:var(--gold)}
+.collection-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;align-items:start}
+.coloring .visual-link {max-width:330px;border-radius:10px}
+.coloring .title-link {font-size:clamp(1.65rem,2.6vw,2.3rem)}
+.coloring .tagline {font-size:1.12rem}
+.coloring .label {margin-top:18px}
+@media(max-width:760px){.collection{margin-top:48px;padding-top:28px}.collection-grid{grid-template-columns:1fr;gap:42px}.collection-publisher{margin-bottom:24px}}
+</style>
 </head>
 
 <body>
@@ -355,6 +365,37 @@
           </p>
         </div>
       </article>
+    </section>
+
+    <section class="collection" aria-labelledby="coloring-heading">
+      <h2 class="collection-heading" id="coloring-heading">The Coloring Book Collection</h2>
+      <p class="collection-publisher">Published by Rigamopolis Media</p>
+      <div class="collection-grid">
+        <article class="card coloring">
+          <a class="visual-link" href="https://www.amazon.com/dp/B0HSGY3FP3" target="_blank" rel="noopener noreferrer" aria-label="View Mischievous Monsters on Amazon"><img src="assets/mischievous-monsters.jpg" alt="Mischievous Monsters: A Fun &amp; Imaginative Coloring Book — front cover" width="1000" height="1295"></a>
+          <div class="label">
+            <a class="title-link" href="https://www.amazon.com/dp/B0HSGY3FP3" target="_blank" rel="noopener noreferrer">Mischievous Monsters</a>
+            <p class="tagline">A Fun &amp; Imaginative Coloring Book</p>
+            <p class="destination"><a href="https://www.amazon.com/dp/B0HSGY3FP3" target="_blank" rel="noopener noreferrer">Book &nbsp;/&nbsp; Amazon</a></p>
+          </div>
+        </article>
+        <article class="card coloring">
+          <a class="visual-link" href="https://www.amazon.com/dp/B0HSLC5WSH" target="_blank" rel="noopener noreferrer" aria-label="View Geometric Life on Amazon"><img src="assets/geometric-life.jpg" alt="Geometric Life: A Creative Coloring Book — front cover" width="1000" height="1295"></a>
+          <div class="label">
+            <a class="title-link" href="https://www.amazon.com/dp/B0HSLC5WSH" target="_blank" rel="noopener noreferrer">Geometric Life</a>
+            <p class="tagline">A Creative Coloring Book</p>
+            <p class="destination"><a href="https://www.amazon.com/dp/B0HSLC5WSH" target="_blank" rel="noopener noreferrer">Book &nbsp;/&nbsp; Amazon</a></p>
+          </div>
+        </article>
+        <article class="card coloring">
+          <a class="visual-link" href="https://www.amazon.com/dp/B0HT5LTKZ4" target="_blank" rel="noopener noreferrer" aria-label="View Gnomes &amp; Shrooms on Amazon"><img src="assets/gnomes-and-shrooms.jpg" alt="Gnomes &amp; Shrooms: A Magical Coloring Book — front cover" width="1000" height="1295"></a>
+          <div class="label">
+            <a class="title-link" href="https://www.amazon.com/dp/B0HT5LTKZ4" target="_blank" rel="noopener noreferrer">Gnomes &amp; Shrooms</a>
+            <p class="tagline">A Magical Coloring Book</p>
+            <p class="destination"><a href="https://www.amazon.com/dp/B0HT5LTKZ4" target="_blank" rel="noopener noreferrer">Book &nbsp;/&nbsp; Amazon</a></p>
+          </div>
+        </article>
+      </div>
     </section>
 
     <section class="contact" aria-label="Contact">
