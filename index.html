@@ -300,12 +300,18 @@
 .collection {margin-top:64px;padding-top:36px;border-top:1px solid var(--line);text-align:center}
 .collection-heading {margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(2.3rem,4vw,3.4rem);font-weight:600;color:var(--navy)}
 .collection-publisher {margin:5px 0 32px;font-family:"Cormorant Garamond",Georgia,serif;font-size:1.3rem;font-style:italic;color:var(--gold)}
-.collection-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;align-items:start}
+.collection-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;align-items:start}
 .coloring .visual-link {max-width:330px;border-radius:10px}
 .coloring .title-link {font-size:clamp(1.65rem,2.6vw,2.3rem)}
 .coloring .tagline {font-size:1.12rem}
 .coloring .label {margin-top:18px}
 @media(max-width:760px){.collection{margin-top:48px;padding-top:28px}.collection-grid{grid-template-columns:1fr;gap:42px}.collection-publisher{margin-bottom:24px}}
+
+.media-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;margin-top:28px}
+.media-player {width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:var(--navy);box-shadow:0 12px 30px rgba(20,25,38,.14)}
+.media-grid .destination {margin-top:16px}
+@media (min-width:761px) and (max-width:1000px){.collection-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}}
+@media(max-width:760px){.media-grid{grid-template-columns:1fr;gap:28px}}
 </style>
 </head>
 
@@ -367,6 +373,20 @@
       </article>
     </section>
 
+    <section class="collection" aria-labelledby="media-heading">
+      <h2 class="collection-heading" id="media-heading">Music / Video / Animation</h2>
+      <div class="media-grid">
+        <article class="card">
+          <iframe class="media-player" src="https://www.youtube-nocookie.com/embed/g5r8z-OZkLs" title="Featured video 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <p class="destination"><a href="https://www.youtube.com/watch?v=g5r8z-OZkLs" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+        </article>
+        <article class="card">
+          <iframe class="media-player" src="https://www.youtube-nocookie.com/embed/wTgDlM7Jkrg" title="Featured video 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <p class="destination"><a href="https://www.youtube.com/watch?v=wTgDlM7Jkrg" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+        </article>
+      </div>
+    </section>
+
     <section class="collection" aria-labelledby="coloring-heading">
       <h2 class="collection-heading" id="coloring-heading">The Coloring Book Collection</h2>
       <p class="collection-publisher">Published by <a href="https://rigamopolis.media" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;border-bottom:1px solid currentColor;">Rigamopolis Media</a></p>
@@ -393,6 +413,14 @@
             <a class="title-link" href="https://www.amazon.com/dp/B0HT5LTKZ4" target="_blank" rel="noopener noreferrer">Gnomes &amp; Shrooms</a>
             <p class="tagline">A Magical Coloring Book</p>
             <p class="destination"><a href="https://www.amazon.com/dp/B0HT5LTKZ4" target="_blank" rel="noopener noreferrer">Book &nbsp;/&nbsp; Amazon</a></p>
+          </div>
+        </article>
+        <article class="card coloring">
+          <a class="visual-link" href="https://www.amazon.com/dp/B0HTJP6XKW" target="_blank" rel="noopener noreferrer" aria-label="View Mandalas, Fractals &amp; Patterns on Amazon"><img src="assets/mandalas-fractals-patterns.jpg" alt="Mandalas, Fractals &amp; Patterns: A Meditative Coloring Book — front cover" width="1000" height="1295"></a>
+          <div class="label">
+            <a class="title-link" href="https://www.amazon.com/dp/B0HTJP6XKW" target="_blank" rel="noopener noreferrer">Mandalas, Fractals &amp; Patterns</a>
+            <p class="tagline">A Meditative Coloring Book</p>
+            <p class="destination"><a href="https://www.amazon.com/dp/B0HTJP6XKW" target="_blank" rel="noopener noreferrer">Book &nbsp;/&nbsp; Amazon</a></p>
           </div>
         </article>
       </div>
